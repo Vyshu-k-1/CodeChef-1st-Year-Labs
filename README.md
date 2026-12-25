@@ -142,11 +142,11 @@ Replace `Program Name.c` with the actual filename.
 
 ## Notes
 
-- This is a student learning and reference repository.
-- CodeChef solution links and submission details are included in program headers where available.
-- Some submission dates or status details may be marked as unverified if they could not be confirmed.
-- Use these programs to understand the logic and practise writing your own solutions.
-- The programs have not all been independently compiled or tested as part of this README update.
+- I created this repository as a place to organize my first-year programming lab work and CodeChef practice solutions.
+- I have included CodeChef solution links and submission details in program headers wherever they are available.
+- If I could not confirm a submission date or status, I have marked it as unverified.
+- I use this repository to track my learning, practise problem-solving, and keep my C programs organized week by week.
+- I have not independently compiled or tested every program as part of this README update.
 
 ## Contributions
 
