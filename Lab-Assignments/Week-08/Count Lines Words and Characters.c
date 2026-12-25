@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Count Lines, Words and Characters
+ * CodeChef Code:   1397107207
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW8/problems/COUNTLINE
+ * First Submitted: 20 Nov 2026
+ * Status:          Accepted (10/10 test cases)
+ * Approach:        Read input line by line until the stopping marker is encountered.
+ *                  Count each line and its characters, identify word beginnings using
+ *                  whitespace separators, and print the three totals.
+ */
 #include <stdio.h>
 
 int main() {
