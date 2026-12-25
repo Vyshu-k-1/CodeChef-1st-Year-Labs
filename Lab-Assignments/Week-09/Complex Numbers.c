@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Complex Numbers
+ * CodeChef Code:   1401182698
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW9/problems/COMPLNUM
+ * First Submitted: 27 Nov 2026
+ * Status:          Accepted (12/12 test cases)
+ * Approach:        Represent a complex number using a structure with real and imaginary
+ *                  parts. Use separate functions to read, add, subtract, multiply and
+ *                  display complex numbers according to the selected operation.
+ */
 #include <stdio.h>
 typedef struct
 {
