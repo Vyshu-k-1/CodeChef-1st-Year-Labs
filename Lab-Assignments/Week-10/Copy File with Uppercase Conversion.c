@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Copy File with Uppercase Conversion
+ * CodeChef Code:   1401187427
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW10/problems/CASECHG
+ * First Submitted: 27 Nov 2026
+ * Status:          Accepted (10/10 test cases)
+ * Approach:        Open the source file for reading and the destination file for writing.
+ *                  Read each character, convert it to uppercase using toupper(), write it
+ *                  to the destination, and close both files.
+ */
 #include <stdio.h>
 #include <ctype.h>
 
