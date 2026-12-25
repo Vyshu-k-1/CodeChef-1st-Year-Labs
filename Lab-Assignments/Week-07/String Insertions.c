@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   String Insertions
+ * CodeChef Code:   1397197382
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW7/problems/C6QUE03
+ * First Submitted: 20 Nov 2026
+ * Status:          Accepted (2/2 test cases)
+ * Approach:        Read two strings S and P and the insertion position. Copy the
+ *                  characters before the specified position, insert P, then copy the
+ *                  remaining characters of S and print the result.
+ */
 #include <stdio.h>
 #include <string.h>
 int main() {
