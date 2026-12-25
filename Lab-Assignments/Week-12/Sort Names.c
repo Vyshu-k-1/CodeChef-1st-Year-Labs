@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Sort Names
+ * CodeChef Code:   1397238398
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW12/problems/SEARNAME
+ * First Submitted: 20 Nov 2026
+ * Status:          Accepted (6/6 test cases)
+ * Approach:        Read the number of names and store them in a two-dimensional character
+ *                  array. Sort the names in lexicographical order using qsort() and a
+ *                  string comparison function, then print them.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
