@@ -1,52 +1,137 @@
 # CodeChef – 1st Year Lab Assignments
 
-A collection of first-year B.Tech programming lab programs and practice solutions, organized week by week.
-
-The repository is intended as a reference for students learning programming fundamentals and practising problem-solving through lab assignments and CodeChef problems.
+A week-wise collection of first-year B.Tech programming lab programs and CodeChef practice solutions, written in **C**.
 
 ## About
-
 - **Course:** First-Year B.Tech
-- **Semester:** First Semester
 - **Branch context:** ECE
-- **Primary language in the uploaded solutions:** C
-- **Organization:** Week-wise folders
+- **Programming language:** C
+- **Organization:** Week-wise folders (Weeks 01–12)
 
-## Repository Structure
+## Program Index
 
-Programs are arranged inside `Lab-Assignments` by week. The folders currently include:
+This index lists the program files currently present in the repository, including the programs that were already there before the latest additions.
 
-```text
-Lab-Assignments/
-├── Week-06/
-├── Week-07/
-├── Week-08/
-├── Week-09/
-├── Week-10/
-└── Week-12/
-```
+<details>
+<summary><strong>Week 01</strong> (2 programs)</summary>
 
-More weeks and solutions may be added as the lab work progresses.
+- Maximum and Minimum of Three Numbers
+- Simple and Compound Interest
+
+</details>
+
+<details>
+<summary><strong>Week 02</strong> (2 programs)</summary>
+
+- Decimal to Binary
+- Multiplication Table
+
+</details>
+
+<details>
+<summary><strong>Week 03</strong> (3 programs)</summary>
+
+- Arithmetic Operations
+- Prime Check
+- Sum of Digit
+
+</details>
+
+<details>
+<summary><strong>Week 04</strong> (2 programs)</summary>
+
+- Matrix Addition and Multiplication
+- Minimum Maximum and Average in Array
+
+</details>
+
+<details>
+<summary><strong>Week 05</strong> (3 programs)</summary>
+
+- Array Traversal with Pointers
+- Chef and Reverse Pointer
+- Print Fibonacci Series
+
+</details>
+
+<details>
+<summary><strong>Week 06</strong> (3 programs)</summary>
+
+- Array Traversal with Pointers
+- Chef and Reverse Pointer
+- Print Fibonacci Series
+
+</details>
+
+<details>
+<summary><strong>Week 07</strong> (3 programs)</summary>
+
+- Delete N Characters
+- Palindrome Check
+- String Insertions
+
+</details>
+
+<details>
+<summary><strong>Week 08</strong> (2 programs)</summary>
+
+- Count Lines Words and Characters
+- Linear Search in String
+
+</details>
+
+<details>
+<summary><strong>Week 09</strong> (1 program)</summary>
+
+- Complex Numbers
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong> (4 programs)</summary>
+
+- Binary Search Iterative
+- Copy File with Uppercase Conversion
+- Merge Two Files into a Third File
+- Sequential Search
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong> (3 programs)</summary>
+
+- Implement Bubble Sort
+- Insertion Sort
+- Selection Sort Descending
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong> (1 program)</summary>
+
+- Sort Names
+
+</details>
 
 ## Topics Covered
 
-- Arrays and pointer arithmetic
-- Searching and string operations
-- Palindrome checking and string manipulation
-- Fibonacci series
-- Complex numbers
+- Basic input/output and arithmetic operations
+- Conditional statements and loops
+- Number systems and number-based problems
+- Arrays, matrices and pointer arithmetic
+- Searching and sorting techniques
+- Strings and string manipulation
+- Structures and complex numbers
 - File handling and file operations
-- Sorting names
-- Counting lines, words and characters
 
 ## How to Use
 
-1. Open the week folder you need.
+1. Open the required week folder under [Lab-Assignments](./Lab-Assignments).
 2. Select a `.c` source file.
-3. Read the program header comments for problem details and the approach.
-4. Compile and run it using a C compiler, such as GCC, if you want to practise locally.
+3. Read any comments in the program for problem details and approach.
+4. Compile and run it using a C compiler such as GCC.
 
-Example with GCC:
+Example using GCC:
 
 ```bash
 gcc "Program Name.c" -o program
@@ -58,14 +143,14 @@ Replace `Program Name.c` with the actual filename.
 ## Notes
 
 - This is a student learning and reference repository.
-- CodeChef solution links and submission details are included in program headers when available.
+- CodeChef solution links and submission details are included in program headers where available.
 - Some submission dates or status details may be marked as unverified if they could not be confirmed.
-- Try understanding and writing the programs yourself before using them as references.
-- The programs have not all been independently compiled or tested as part of this repository update.
+- Use these programs to understand the logic and practise writing your own solutions.
+- The programs have not all been independently compiled or tested as part of this README update.
 
 ## Contributions
 
-Suggestions, corrections and improvements are welcome. If you find an issue, you can open a GitHub issue or submit a pull request.
+Suggestions, corrections and improvements are welcome. You can open a GitHub issue or submit a pull request.
 
 ## Support
 
