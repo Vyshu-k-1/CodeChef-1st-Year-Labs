@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Merge Two Files into a Third File
+ * CodeChef Code:   1401262285
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW10/problems/MERGEFILES
+ * First Submitted: 27 Nov 2026
+ * Status:          Accepted (12/12 test cases)
+ * Approach:        Open two input files and one output file. Copy the contents of the
+ *                  first input file into the output, add a separator, then copy the
+ *                  second file and close all files.
+ */
 #include <stdio.h>
 int main()
 {
