@@ -1,3 +1,13 @@
+/*
+ * Problem Title:   Delete N Characters
+ * CodeChef Code:   1397192144
+ * Problem Link:    https://www.codechef.com/learn/course/gnara-s1-pps-c-2026-lab-probs/NRYW7/problems/DELNCHARS
+ * First Submitted: 20 Nov 2026
+ * Status:          Accepted (5/5 test cases)
+ * Approach:        Read the string, starting position and number of characters to delete.
+ *                  Copy the characters before that position and then copy the remaining
+ *                  characters after the deletion range. Print the modified string.
+ */
 #include<stdio.h>
 #include<string.h>
 int main(){
